@@ -2,23 +2,26 @@
 title: 'dsh-net-opt'
 linkTitle: 'dsh-net-opt'
 description: 'dsh-net-opt 中文 README：解决 provider 请求「连接经常失败」的问题。JavaScript · 其他。收录项目简介、使用方式与相关资源。'
-weight: -2
+weight: -3
 draft: false
 repo_name: 'NEVSTOP-LAB/dsh-net-opt'
 repo_url: 'https://github.com/NEVSTOP-LAB/dsh-net-opt'
 repo_language: 'JavaScript'
-repo_stars: 2
+repo_stars: 3
 repo_group: 'other'
 topics: ['deepseek-harness', 'dsh', 'dsh-plugin', 'network']
 ---
 
-> **NEVSTOP-LAB/dsh-net-opt** · 来源：[GitHub](https://github.com/NEVSTOP-LAB/dsh-net-opt) · 语言：`JavaScript` · ⭐ 2
+> **NEVSTOP-LAB/dsh-net-opt** · 来源：[GitHub](https://github.com/NEVSTOP-LAB/dsh-net-opt) · 语言：`JavaScript` · ⭐ 3
 >
 > 解决 provider 请求「连接经常失败」的问题
 >
 > 主题：`deepseek-harness` · `dsh` · `dsh-plugin` · `network`
 
 ---
+
+> [!NOTE]
+> 兼容 DSH 0.2.x（`engines.dsh` 见 `package.json`）；实测 `0.2.0-rc.2`、`0.2.1-rc.5`、`0.2.2-rc.5`（Linux CI 逐版本装载验证）。
 
 # dsh-net-opt
 

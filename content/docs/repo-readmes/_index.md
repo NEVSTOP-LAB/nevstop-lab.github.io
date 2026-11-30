@@ -105,12 +105,12 @@ LabVIEW / TestStand 等的独立示例项目。
 
 尚未归类的仓库。
 
-- [**dsh-approval-mode**](/docs/repo-readmes/dsh-approval-mode/) — dsh-approval-mode 中文 README：DSH 审批模式插件，在 DSH 窗口的权限下拉框（Read Only / Workspace Write / Full Access）旁边加一个「...
-  `JavaScript` · ⭐ 10 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-approval-mode)
 - [**NEVSTOP-LoginWindow**](/docs/repo-readmes/nevstop-loginwindow/) — NEVSTOP-LoginWindow 中文 README：通用登录界面。LabVIEW · 其他。收录项目简介、使用方式与相关资源。
   `LabVIEW` · ⭐ 10 · [GitHub](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow)
+- [**dsh-approval-mode**](/docs/repo-readmes/dsh-approval-mode/) — dsh-approval-mode 中文 README：DSH 审批模式插件，在 DSH 窗口的权限下拉框（Read Only / Workspace Write / Full Access）旁边加一个「...
+  `JavaScript` · ⭐ 9 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-approval-mode)
 - [**dsh-net-opt**](/docs/repo-readmes/dsh-net-opt/) — dsh-net-opt 中文 README：解决 provider 请求「连接经常失败」的问题。JavaScript · 其他。收录项目简介、使用方式与相关资源。
-  `JavaScript` · ⭐ 2 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-net-opt)
+  `JavaScript` · ⭐ 3 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-net-opt)
 - [**dsh-bridge-tunnel-hub**](/docs/repo-readmes/dsh-bridge-tunnel-hub/) — dsh-bridge-tunnel-hub 中文 README：dsh-bridge 公网隧道地址登记：把每台机器的隧道地址汇总到一个 Gist，随时查得到。JavaScript...
   `JavaScript` · ⭐ 1 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-bridge-tunnel-hub)
 - [**dsh-gfm-alerts**](/docs/repo-readmes/dsh-gfm-alerts/) — DSH GitHub 提示块插件：把回复里的 > \[!NOTE\] / \[!TIP\] / \[!IMPORTANT\] / \[!WARNING\] / \[!CAUTION\] 渲染成 GitHub 风格。
