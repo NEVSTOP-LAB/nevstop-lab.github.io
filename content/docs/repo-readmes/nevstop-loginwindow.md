@@ -2,17 +2,17 @@
 title: 'NEVSTOP-LoginWindow'
 linkTitle: 'NEVSTOP-LoginWindow'
 description: 'NEVSTOP-LoginWindow 中文 README：通用登录界面。LabVIEW · 其他。收录项目简介、使用方式与相关资源。'
-weight: -10
+weight: -9
 draft: false
 repo_name: 'NEVSTOP-LAB/NEVSTOP-LoginWindow'
 repo_url: 'https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow'
 repo_language: 'LabVIEW'
-repo_stars: 10
+repo_stars: 9
 repo_group: 'other'
 topics: ['labview', 'transformer']
 ---
 
-> **NEVSTOP-LAB/NEVSTOP-LoginWindow** · 来源：[GitHub](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow) · 语言：`LabVIEW` · ⭐ 10
+> **NEVSTOP-LAB/NEVSTOP-LoginWindow** · 来源：[GitHub](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow) · 语言：`LabVIEW` · ⭐ 9
 >
 > 通用登录界面
 >

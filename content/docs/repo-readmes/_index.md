@@ -37,7 +37,7 @@ CSM Framework 本体、官方扩展、IDE / 编辑器插件，以及 CSM 相关�
 - [**csm-keynotes-collection**](/docs/repo-readmes/csm-keynotes-collection/) — csm-keynotes-collection 中文 README：Public CSM Keynotes Collection | 公开的 CSM 讲演资料集合。CSM 核心框架与工具。
   ⭐ 4 · [GitHub](https://github.com/NEVSTOP-LAB/csm-keynotes-collection)
 - [**csm-vsc-extension**](/docs/repo-readmes/csm-vsc-extension/) — csm-vsc-extension 中文 README：为 CSM 提供 Visual Studio Code 支持的插件。TypeScript · CSM 核心框架与工具。
-  `TypeScript` · ⭐ 2 · [GitHub](https://github.com/NEVSTOP-LAB/csm-vsc-extension)
+  `TypeScript` · ⭐ 3 · [GitHub](https://github.com/NEVSTOP-LAB/csm-vsc-extension)
 - [**csm-community-example**](/docs/repo-readmes/csm-community-example/) — csm-community-example 中文 README：使用 csm vscode extension + LabVIEW 创建的范例项目。LabVIEW · CSM 核心框架与工具。
   `LabVIEW` · ⭐ 1 · [GitHub](https://github.com/NEVSTOP-LAB/csm-community-example)
 - [**Try-Beta-Version-of-CSMF**](/docs/repo-readmes/try-beta-version-of-csmf/) — Try-Beta-Version-of-CSMF 中文 README：Add Menu:  Tools >> CSM >> Try Beta Beta Version of CSMF。LabVIEW · CSM 核心框架与工具。
@@ -105,10 +105,10 @@ LabVIEW / TestStand 等的独立示例项目。
 
 尚未归类的仓库。
 
-- [**NEVSTOP-LoginWindow**](/docs/repo-readmes/nevstop-loginwindow/) — NEVSTOP-LoginWindow 中文 README：通用登录界面。LabVIEW · 其他。收录项目简介、使用方式与相关资源。
-  `LabVIEW` · ⭐ 10 · [GitHub](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow)
 - [**dsh-approval-mode**](/docs/repo-readmes/dsh-approval-mode/) — dsh-approval-mode 中文 README：DSH 审批模式插件，在 DSH 窗口的权限下拉框（Read Only / Workspace Write / Full Access）旁边加一个「...
   `JavaScript` · ⭐ 9 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-approval-mode)
+- [**NEVSTOP-LoginWindow**](/docs/repo-readmes/nevstop-loginwindow/) — NEVSTOP-LoginWindow 中文 README：通用登录界面。LabVIEW · 其他。收录项目简介、使用方式与相关资源。
+  `LabVIEW` · ⭐ 9 · [GitHub](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow)
 - [**dsh-net-opt**](/docs/repo-readmes/dsh-net-opt/) — dsh-net-opt 中文 README：解决 provider 请求「连接经常失败」的问题。JavaScript · 其他。收录项目简介、使用方式与相关资源。
   `JavaScript` · ⭐ 3 · [GitHub](https://github.com/NEVSTOP-LAB/dsh-net-opt)
 - [**dsh-bridge-tunnel-hub**](/docs/repo-readmes/dsh-bridge-tunnel-hub/) — dsh-bridge-tunnel-hub 中文 README：dsh-bridge 公网隧道地址登记：把每台机器的隧道地址汇总到一个 Gist，随时查得到。JavaScript...
