@@ -9,7 +9,7 @@ contributors:
 
 > 【2026Q3 精简公告】CSM 2026Q3 已发布。本期把上一季度的 Linux 兼容性验证推进到具体功能层面：新增 `String to Path.vi`，API-String 与 INI-Variable 同时接受 `/` 与 `\` 作为路径分隔符；全局日志新增广播过滤规则、`SyncMsg`/`AsyncMsg Complete` 日志类型与自定义 USERLOG；Debug Console 支持 Python CSM 模块的 API 读取与自动补全。同时修复了状态注册参数可能被外部消息打断的问题。建议从 v2026.Q2 升级，并重点回归日志过滤配置与路径类参数。
 
-2026 年 10 月的 CSM 2026Q3 更新已经发布到 GitHub Release，VIPM 上的测试包同步更新。如果你觉得 CSM 对你有帮助，请在 GitHub / Gitee 上 star 对应的仓库！也欢迎有经验的 LabVIEW 高手参与到 CSM 的开发中来，NEVSTOP-LAB 开放申请，详情参考 github 组织主页描述。
+2026 年 10 月的 CSM 2026Q3 更新已经发布到 GitHub Release。如果你觉得 CSM 对你有帮助，请在 GitHub / Gitee 上 star 对应的仓库！也欢迎有经验的 LabVIEW 高手参与到 CSM 的开发中来，NEVSTOP-LAB 开放申请，详情参考 github 组织主页描述。
 
 ![NEVSTOP-LAB 开放申请，详情参考 github 组织主页描述](img-01.jpg)
 
