@@ -2,17 +2,17 @@
 title: 'LabVIEW-QuickDrops-Manager'
 linkTitle: 'LabVIEW-QuickDrops-Manager'
 description: 'LabVIEW-QuickDrops-Manager 中文 README：LabVIEW QuickDrops Manager, which is also a quickdrop itself, assists in managing your quickdrops. With this tool...'
-weight: -13
+weight: -14
 draft: false
 repo_name: 'NEVSTOP-LAB/LabVIEW-QuickDrops-Manager'
 repo_url: 'https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager'
 repo_language: 'LabVIEW'
-repo_stars: 13
+repo_stars: 14
 repo_group: 'labview-libs'
 topics: ['environments', 'labview', 'quickdrop', 'vipm']
 ---
 
-> **NEVSTOP-LAB/LabVIEW-QuickDrops-Manager** · 来源：[GitHub](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) · 语言：`LabVIEW` · ⭐ 13
+> **NEVSTOP-LAB/LabVIEW-QuickDrops-Manager** · 来源：[GitHub](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) · 语言：`LabVIEW` · ⭐ 14
 >
 > LabVIEW QuickDrops Manager, which is also a quickdrop itself, assists in managing your quickdrops. With this tool, there is no need to assign a key to each quick drop and remember it; simply type keywords to search for and execute the desired action. 
 >
