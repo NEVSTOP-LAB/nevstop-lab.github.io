@@ -5,7 +5,7 @@ draft: false
 ---
 
 自动同步自 [NEVSTOP-LAB 组织](https://github.com/NEVSTOP-LAB) 内 public 仓库的中文 README，
-当 README 中包含不少于 50 个中文字符时被收录。当前共收录 **40** 个仓库，按主题分组如下：
+当 README 中包含不少于 50 个中文字符时被收录。当前共收录 **41** 个仓库，按主题分组如下：
 
 ## CSM 应用与示例
 
@@ -44,6 +44,8 @@ CSM Framework 本体、官方扩展、IDE / 编辑器插件，以及 CSM 相关�
   `LabVIEW` · ⭐ 1 · [GitHub](https://github.com/NEVSTOP-LAB/Try-Beta-Version-of-CSMF)
 - [**CSM-LLM-QA**](/docs/repo-readmes/csm-llm-qa/) — CSM-LLM-QA 中文 README：通过 LLM+RAG 实现回复CSM相关问题的基础设施。Python · CSM 核心框架与工具。
   `Python` · ⭐ 0 · [GitHub](https://github.com/NEVSTOP-LAB/CSM-LLM-QA)
+- [**CSM-Python-Arguments**](/docs/repo-readmes/csm-python-arguments/) — CSM-Python-Arguments 中文 README：CSM 参数编解码的 Python 实现：APIString / SAFESTR / ERRSTR / HEXSTR / MASSDATA。Python · CSM 核心框架与...
+  `Python` · ⭐ 0 · [GitHub](https://github.com/NEVSTOP-LAB/CSM-Python-Arguments)
 
 ## LabVIEW 库与工具
 
